@@ -1,0 +1,9 @@
+body{
+    background-color: rgba(70, 64, 64, 0.377);
+    color:white
+}
+#buttonCheck{
+    background-color: rgba(252, 17, 17, 0.521);
+    border:none;
+    border-radius: 5px;
+}
