@@ -1,0 +1,15 @@
+body{
+    background-color: rgba(139, 255, 7, 0.507);
+}
+
+#number {
+    text-align: center;
+}
+
+#buttonRoll {
+    display: block;
+    margin: auto;
+    background-color: hsl(352, 96%, 40%);
+    border: none;
+    border-radius: 5px;
+}
