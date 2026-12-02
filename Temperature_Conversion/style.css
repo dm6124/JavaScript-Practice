@@ -1,0 +1,17 @@
+body{
+    background-color: hsla(91, 72%, 48%, 0.623);
+    color: white;
+    text-align: center;
+}
+
+#container{
+    background-color: hsl(355, 86%, 39%);
+    width:fit-content;
+    margin: auto;
+    border-radius: 5px;
+    
+}
+
+#button{
+    margin:10px;
+}
