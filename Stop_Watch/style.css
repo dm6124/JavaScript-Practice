@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(221, 39%, 11%);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+#clock-container {
+    order: -1;
+    text-align: center;
+}
+
+#heading {
+    color: hsl(300, 80%, 50%);
+    font-size: 30px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+#clock {
+    font-family: monospace;
+    font-size: clamp(32px, 8vw, 60px);
+    background-color: hsl(215, 28%, 17%);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid hsl(215, 14%, 34%);
+    box-shadow: 0 0 20px hsla(293, 100%, 54%, 0.15);
+    margin: 15px 0 30px;
+}
+
+#button-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+#start, #reset, #stop {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#start {
+    background-color: hsl(142, 76%, 36%);
+}
+
+#reset {
+    background-color: hsl(215, 19%, 27%);
+}
+
+#stop {
+    background-color: hsl(0, 72%, 51%);
+}
+
+button:hover {
+    filter: brightness(1.2);
+    transform: translateY(5px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
