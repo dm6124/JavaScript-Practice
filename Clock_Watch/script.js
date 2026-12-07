@@ -1,5 +1,8 @@
-let invoiceNumber = 111111111;
+function updateClock() {
+    let time = new Date().toLocaleTimeString();
 
-let invoice = "INV-" + String(invoiceNumber).padStart(6, "0");
+    document.getElementById("clock").textContent = time;
+}
 
-console.log(invoice);
+updateClock();
+setInterval(updateClock, 1000);
